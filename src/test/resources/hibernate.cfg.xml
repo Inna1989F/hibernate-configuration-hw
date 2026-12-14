@@ -1,7 +1,7 @@
 <hibernate-configuration>
     <session-factory>
         <property name="connection.driver_class">org.hsqldb.jdbcDriver</property>
-        <property name="connection.url">jdbc:hsqldb:mem</property>
+        <property name="connection.url">jdbc:hsqldb:mem:testdb</property>
         <property name="connection.username">sa</property>
         <property name="connection.password"/>
         <property name="dialect">org.hibernate.dialect.HSQLDialect</property>

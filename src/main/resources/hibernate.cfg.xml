@@ -19,7 +19,7 @@
         </property>
 
         <property name="hibernate.connection.password">
-            YOUR_PASSWORD
+            ${YOUR_PASSWORD}
         </property>
 
         <property name="hibernate.dialect">

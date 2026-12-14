@@ -1,4 +1,4 @@
-package mate.academy.dao;
+package mate.academy.lib;
 
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
